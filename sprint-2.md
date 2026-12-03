@@ -79,4 +79,4 @@ En este sprint se configuraron y validaron los servicios y tareas de administrac
 ## 4. Video de Sustentación (Máximo 4 Minutos)
 > En el video se muestra `codigo_sprint2.txt` con `cat` y `date` en el *home* del usuario principal de las dos VMs, y cada integrante aparece con su rostro diciendo su nombre y qué hizo en los primeros 10 segundos.
 
-[Ver video del Sprint 2 en YouTube](https://www.youtube.com/watch?v=ID_DEL_VIDEO)
+[Ver video del Sprint 2 en YouTube](https://youtu.be/_t80IH9V8z8?si=Eh7epSrbYdRNVqpc)

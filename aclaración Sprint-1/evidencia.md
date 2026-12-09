@@ -7,10 +7,7 @@ Durante la carga y organización de las evidencias en el repositorio **MV-kubunt
 - **Repositorio:** (https://github.com/yustinramos/MV-kubuntu)
 - **Carpeta destino:** `aclaración Sprint-1/`
 - **Carga directa (interfaz web de GitHub):**
-  1. Abre [https://github.com/yustinramos/MV-kubuntu](https://github.com/yustinramos/MV-kubuntu) y entra en la carpeta `aclaración Sprint-1` (o créala al subir el primer archivo).
-  2. Haz clic en **Add file > Upload files**, arrastra las capturas de cada numeral y confirma el *commit*.
-  3. Sustituye los nombres de ejemplo (`imagen_X.png`) por los nombres reales de tus archivos dentro de la carpeta.
-
+ 
 ---
 
 ## Relación de evidencias por apartado

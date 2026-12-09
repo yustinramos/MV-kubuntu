@@ -1,7 +1,6 @@
 # Aclaración Sprint 1
 
 ## 1. Enlace al Video de Evidencia
-* **Duración:** Máximo 3 minutos
 * **Contenido:** Ambas VMs encendidas, conexión SSH desde la máquina gráfica, prompt de la consola y comando `date`
 * **Enlace:** [Ver video de evidencia](AQUI_VA_EL_ENLACE_DE_TU_VIDEO)
 

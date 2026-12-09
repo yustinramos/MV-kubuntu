@@ -2,7 +2,7 @@
 
 ## 1. Enlace al Video de Evidencia
 * **Contenido:** Ambas VMs encendidas, conexión SSH desde la máquina gráfica, prompt de la consola y comando `date`
-* **Enlace:** [Ver video de evidencia]((https://youtu.be/aBWVqkiz9Ig))
+* **Enlace:** [Ver video de evidencia](https://youtu.be/aBWVqkiz9Ig)
 
 ---
 

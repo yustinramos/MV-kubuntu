@@ -9,6 +9,8 @@ Durante la carga y organización de las evidencias en el repositorio **MV-kubunt
 ### 3.1. Usuarios y grupo `proyecto` (`/srv/proyecto`) — 2 imágenes
 - ![3.1 - Evidencia 1](img/ev-3-1-1.png)
 - ![3.1 - Evidencia 2](img/ev-3-1-2.png)
+- ![3.2 - Evidencia 3](img/ev-3-1-3.png)
+- ![3.2 - Evidencia 4](img/ev-3-1-4.png)
 
 ### 3.2. `sudo`, grupo de administradores, `chmod` y `chown` — 2 imágenes
 - ![3.2 - Evidencia 1](img/ev-3-2-1.png)

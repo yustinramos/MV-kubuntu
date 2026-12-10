@@ -34,11 +34,11 @@ Durante la carga y organización de las evidencias en el repositorio **MV-kubunt
 - ![3.6 - Evidencia 1](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-6-1.png?raw=true)
 
 ### 3.7. Procesos (`R`, `S`, `T` y `Z` con `zombi.py`) — 5 imágenes
-- ![3.7 - Evidencia 1](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-7-1.png?raw=true)
-- ![3.7 - Evidencia 2](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-7-2.png?raw=true)
-- ![3.7 - Evidencia 3](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-7-3.png?raw=true)
-- ![3.7 - Evidencia 4](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-7-4.png?raw=true)
-- ![3.7 - Evidencia 5](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-7-5.png?raw=true)
+- ![3.7 - Evidencia 1](img/ev-3-7-1.png)
+- ![3.7 - Evidencia 2](img/ev-3-7-2.png)
+- ![3.7 - Evidencia 3](img/ev-3-7-3.png)
+- ![3.7 - Evidencia 4](img/ev-3-7-4.png)
+- ![3.7 - Evidencia 5](img/ev-3-7-5.png)
 
 ### 3.8. Docker Engine — 3 imágenes
 - ![3.8 - Evidencia 1](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-8-1.png?raw=true)

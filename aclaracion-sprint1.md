@@ -9,12 +9,12 @@
 ## 2. Evidencias Gráficas
 
 ### 2.1. Completar evidencias faltantes en la VM gráfica (Kubuntu) — Particiones, df -h y fstab
-- ![2.1 - Evidencia 1](./evidencias/ev-2-1-1.png)
+- ![2.1 - Evidencia 1](./img/ev-2-1-1.png)
 
 ### 2.2. Corregir el comando fstab en g01-consola (Debian)
-- ![2.2 - Evidencia 1](./evidencias/ev-2-2-1.png)
+- ![2.2 - Evidencia 1](./img/ev-2-2-1.png)
 
 ### 2.3. Activar y verificar el servicio SSH en g01-consola
-- ![2.3 - Evidencia 1](./evidencias/ev-2-3-1.png)
+- ![2.3 - Evidencia 1](./img/ev-2-3-1.png)
 
 

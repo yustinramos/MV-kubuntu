@@ -7,31 +7,31 @@ Durante la carga y organización de las evidencias en el repositorio **MV-kubunt
 ## Relación de evidencias por apartado
 
 ### 3.1. Usuarios y grupo `proyecto` (`/srv/proyecto`) — 2 imágenes
-- ![3.1 - Evidencia 1](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-1-1.png?raw=true)
-- ![3.1 - Evidencia 2](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-1-2.png?raw=true)
+- ![3.1 - Evidencia 1](img/ev-3-1-1.png)
+- ![3.1 - Evidencia 2](img/ev-3-1-2.png)
 
 ### 3.2. `sudo`, grupo de administradores, `chmod` y `chown` — 2 imágenes
-- ![3.2 - Evidencia 1](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-2-1.png?raw=true)
-- ![3.2 - Evidencia 2](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-2-2.png?raw=true)
+- ![3.2 - Evidencia 1](img/ev-3-2-1.png)
+- ![3.2 - Evidencia 2](img/ev-3-2-2.png)
 
 ### 3.3. Firewall y prueba de puerto `8080` con `curl` — 3 imágenes
-- ![3.3 - Evidencia 1](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-3-1.png?raw=true)
-- ![3.3 - Evidencia 2](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-3-2.png?raw=true)
-- ![3.3 - Evidencia 3](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-3-3.png?raw=true)
+- ![3.3 - Evidencia 1](img/ev-3-3-1.png)
+- ![3.3 - Evidencia 2](img/ev-3-3-2.png)
+- ![3.3 - Evidencia 3](img/ev-3-3-3.png)
 
 ### 3.4. Llave SSH sin contraseña y actualización del sistema — 3 imágenes
-- ![3.4 - Evidencia 1](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-4-1.png?raw=true)
-- ![3.4 - Evidencia 2](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-4-2.png?raw=true)
-- ![3.4 - Evidencia 3](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-4-3.png?raw=true)
+- ![3.4 - Evidencia 1](img/ev-3-4-1.png)
+- ![3.4 - Evidencia 2](img/ev-3-4-2.png)
+- ![3.4 - Evidencia 3](img/ev-3-4-3.png)
 
 ### 3.5. Script gráfico (`.desktop`) — 4 imágenes
-- ![3.5 - Evidencia 1](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-5-1.png?raw=true)
-- ![3.5 - Evidencia 2](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-5-2.png?raw=true)
-- ![3.5 - Evidencia 3](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-5-3.png?raw=true)
-- ![3.5 - Evidencia 4](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-5-4.png?raw=true)
+- ![3.5 - Evidencia 1](img/ev-3-5-1.png)
+- ![3.5 - Evidencia 2](img/ev-3-5-2.png)
+- ![3.5 - Evidencia 3](img/ev-3-5-3.png)
+- ![3.5 - Evidencia 4](img/ev-3-5-4.png)
 
 ### 3.6. Script de consola — 1 imagen
-- ![3.6 - Evidencia 1](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-6-1.png?raw=true)
+- ![3.6 - Evidencia 1](img/ev-3-6-1.png)
 
 ### 3.7. Procesos (`R`, `S`, `T` y `Z` con `zombi.py`) — 5 imágenes
 - ![3.7 - Evidencia 1](img/ev-3-7-1.png)
@@ -41,7 +41,7 @@ Durante la carga y organización de las evidencias en el repositorio **MV-kubunt
 - ![3.7 - Evidencia 5](img/ev-3-7-5.png)
 
 ### 3.8. Docker Engine — 3 imágenes
-- ![3.8 - Evidencia 1](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-8-1.png?raw=true)
-- ![3.8 - Evidencia 2](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-8-2.png?raw=true)
-- ![3.8 - Evidencia 3](https://github.com/yustinramos/MV-kubuntu/blob/main/aclaraci%C3%B3n%20Sprint-1/ev-3-8-3.png?raw=true)
+- ![3.8 - Evidencia 1](img/ev-3-8-1.png)
+- ![3.8 - Evidencia 2](img/ev-3-8-2.png)
+- ![3.8 - Evidencia 3](img/ev-3-8-3.png)
 

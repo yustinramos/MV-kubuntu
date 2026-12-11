@@ -30,6 +30,9 @@ Durante la carga y organización de las evidencias en el repositorio **MV-kubunt
 - ![3.5 - Evidencia 1](img/ev-3-5-1.png)
 - ![3.5 - Evidencia 2](img/ev-3-5-2.png)
 - ![3.5 - Evidencia 3](img/ev-3-5-3.png)
+
+- ### 3.6. guion de consola — 1 imágenes
+- ![3.6 - Evidencia 1](img/ev-3-5-0.png)
   
 
 ### 3.7. Procesos (`R`, `S`, `T` y `Z` con `zombi.py`) — 5 imágenes

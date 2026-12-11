@@ -9,7 +9,7 @@
 ## 2. Evidencias Gráficas
 
 ### 2.1. Completar evidencias faltantes en la VM gráfica (Kubuntu) — Particiones, df -h y fstab
-- ![2.1 - Evidencia 1](aclaraciones-sprint1/img/ev-2-1-1.png)
+- ![2.1 - Evidencia 1](/img/ev-2-1-1.png)
 
 ### 2.2. Corregir el comando fstab en g01-consola (Debian)
 - ![2.2 - Evidencia 1](./img/ev-2-2-1.png)

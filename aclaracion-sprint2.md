@@ -3,6 +3,7 @@
 ## Motivo de la aclaración
 Durante la carga y organización de las evidencias en el repositorio **MV-kubuntu** (carpeta `aclaración Sprint-1`), se presentaron inconvenientes al subir o agrupar algunas imágenes. Este documento aclara y ordena las capturas correspondientes a cada apartado, manteniendo el registro de *prompt* (`usuario@equipo`) y fecha (`date`) en las evidencias donde aplica.
 ---
+* **Enlace:** [Ver video de evidencia](https://youtu.be/aBWVqkiz9Ig)
 
 ## Relación de evidencias por apartado
 

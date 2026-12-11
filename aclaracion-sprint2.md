@@ -26,11 +26,11 @@ Durante la carga y organización de las evidencias en el repositorio **MV-kubunt
 - ![3.4 - Evidencia 2](img/ev-3-4-2.png)
 - ![3.4 - Evidencia 3](img/ev-3-4-3.png)
 
-### 3.5. Script gráfico (`.desktop`) — 4 imágenes
+### 3.5. Script gráfico (`.desktop`) — 3 imágenes
 - ![3.5 - Evidencia 1](img/ev-3-5-1.png)
 - ![3.5 - Evidencia 2](img/ev-3-5-2.png)
 - ![3.5 - Evidencia 3](img/ev-3-5-3.png)
-- ![3.5 - Evidencia 4](img/ev-3-5-4.png)
+  
 
 ### 3.6. Script de consola — 1 imagen
 - ![3.6 - Evidencia 1](img/ev-3-6-1.png)

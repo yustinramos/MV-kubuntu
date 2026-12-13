@@ -1,23 +1,61 @@
+# Sprint 3: Cierre, Docker Hub y Kubernetes (`g01-consola` y `g01-grafica`)
+
+[⬅ Volver a la portada](README.md)
+
+## 1. Resumen del Sprint 3
+En este sprint se completó el cierre técnico y de documentación del proyecto final:
+- Construcción de una imagen propia a partir de la imagen base asignada al Grupo 01 (`ubuntu`), con `git`, `curl`, editor y compilador instalados mediante `apt`, usuario sin privilegios de administrador (`appuser`) y comentarios en cada instrucción del `Dockerfile`.
+- Ejecución y administración del ciclo de vida del contenedor (`run`, `ps`, `exec`, `logs`, `stop`, `rm` e `inspect`).
+- Etiquetado, publicación en Docker Hub (`marianamejia22/g01-so:v1`), prueba de `docker rmi` y `docker pull`, y redacción del `README` público de la imagen.
+- Despliegue en Kubernetes con Minikube (`--driver=docker` como usuario normal, sin `sudo`), ajuste de almacenamiento moviendo el `data-root` de Docker a `/home/docker-data` tras detectar falta de espacio en `/var`, verificación dentro del pod (`git --version` y `whoami`), escalamiento a 4 réplicas y recreación automática al borrar un pod.
+- Publicación del sitio web completo en GitHub Pages (`lang: es` en `_config.yml`), `Dockerfile` y YAML en el repositorio, y registro de `codigo_sprint3.txt`.
+
 ---
-layout: page
-title: "Sprint 3: Cierre, Docker Hub y Kubernetes"
-permalink: /sprint3/
+
+## 2. Comandos Utilizados por Punto
+
+| Punto del Sprint 3 | Comandos principales | Para qué sirven |
+| :--- | :--- | :--- |
+| **1. `Dockerfile`** | `docker build -t marianamejia22/g01-so:v1 .`, `docker images` | Construir la imagen propia desde la base asignada y verificar su creación local |
+| **2. Contenedor** | `docker run`, `docker ps`, `docker exec`, `docker logs`, `docker stop`, `docker rm`, `docker inspect` | Ejecutar el contenedor, inspeccionar procesos/logs/metadatos, entrar y detener/eliminar |
+| **3. Docker Hub** | `docker tag`, `docker push`, `docker rmi`, `docker pull` | Publicar la imagen en el repositorio público de Docker Hub, borrarla localmente y volverla a descargar |
+| **4. Kubernetes (Minikube)** | `minikube start --driver=docker`, `kubectl get nodes`, `kubectl apply -f ...`, `kubectl get pods -o wide`, `kubectl exec`, `kubectl scale`, `kubectl delete pod`, `kubectl get rs` | Levantar el clúster sin `sudo`, desplegar el `Deployment` de 2 réplicas con `sleep infinity`, validar dentro del pod, escalar a 4 réplicas y comprobar la recreación automática |
+| **5. Código del sprint y sitio** | `echo "..." > ~/codigo_sprint3.txt`, `cat ~/codigo_sprint3.txt`, `date` | Guardar el código publicado por el docente en el home de las VMs y mostrarlo junto con la fecha en el video |
+
 ---
 
-# Sprint 3: Cierre (Imagen propia, Kubernetes y sitio web)
+## 3. Evidencias Gráficas (Sprint 3)
 
-* **Distribución base asignada (Grupo 01):** Ubuntu
-* **VM de consola:** `g01-consola` (Debian, 3 GB RAM, 2 CPU)
-* **Repositorio Docker Hub:** [marianamejia22/g01-so](https://hub.docker.com/r/marianamejia22/g01-so)
+> En cada captura de terminal se muestran el *prompt* (`usuario@equipo`), la fecha del sistema (`date`) y la salida completa sin recortes.
+
+### 3.1. `Dockerfile` y construcción de imagen
+- **Qué se hizo:** Se redactó el `Dockerfile` con comentarios en cada instrucción partiendo de la imagen base asignada, instalando `git`, `curl`, editor y compilador con `apt`, y creando el usuario sin privilegios de administrador (`appuser`).
+- **Comandos / Archivos:** `Dockerfile` en el repositorio, `docker build` y `docker images`.
+![Dockerfile y construcción de imagen](img/s3-01-dockerfile-build.png)
+
+### 3.2. Ciclo de vida del contenedor
+- **Qué se hizo:** Se ejecutó un contenedor y se demostraron los comandos `run`, `ps`, `exec`, `logs`, `stop`, `rm` e `inspect` con su explicación breve.
+- **Comandos:** `docker run`, `docker ps`, `docker exec`, `docker logs`, `docker stop`, `docker rm` y `docker inspect`.
+![Ciclo de vida del contenedor](img/s3-02-contenedor-ciclo.png)
+
+### 3.3. Publicación, `pull` y `README` en Docker Hub
+- **Qué se hizo:** Se etiquetó y subió la imagen a Docker Hub (`marianamejia22/g01-so:v1`), se eliminó la imagen local y se descargó con `docker pull`, verificando la URL pública y el `README` con el nombre del grupo, distribución base, herramientas y comando `docker run`.
+- **Comandos / Evidencia:** `docker push`, `docker rmi`, `docker pull`, captura de la URL pública y `README` en Docker Hub.
+![Push, pull y README en Docker Hub](img/s3-03-docker-hub.png)
+
+### 3.4. Kubernetes en `g01-consola`: nodo, `Deployment` (2 réplicas) y verificación en el pod
+- **Qué se hizo:** Se arrancó Minikube con `--driver=docker` desde el usuario normal (sin `sudo`), se aplicó el YAML con 2 réplicas y `command: ["sleep", "infinity"]` (tras liberar `/var` y mover Docker a `/home/docker-data`), y se verificó dentro de un pod una herramienta instalada (`git --version`) y el usuario no-root (`whoami`).
+- **Comandos / Archivos:** YAML en el repositorio, `minikube start --driver=docker`, `kubectl get nodes`, `kubectl apply`, `kubectl get pods -o wide`, `kubectl exec` (`git --version`, `whoami`).
+![Minikube, Deployment de 2 réplicas y verificación dentro del pod](img/s3-04-k8s-deploy-exec.png)
+
+### 3.5. Escalamiento a 4 réplicas y recreación automática de pod
+- **Qué se hizo:** Se escaló el `Deployment` a 4 réplicas, se borró un pod y se verificó con `get pods` (antes y después) cómo se recrea automáticamente, explicando quién lo recrea (el **ReplicaSet** gestionado por el **Deployment** para mantener las réplicas deseadas).
+- **Comandos:** `kubectl scale deployment ... --replicas=4`, `kubectl get pods`, `kubectl delete pod ...`, `kubectl get pods` y `kubectl get rs`.
+![Escalamiento a 4 réplicas y recreación de pod](img/s3-05-k8s-escalar-borrar.png)
 
 ---
 
-## Video y Código del Sprint 3
+## 4. Video de Sustentación del Sprint 3 (Máximo 5 Minutos)
+> En el video (grabado en pantalla continua y sin cortes) se muestra `codigo_sprint3.txt` con `cat` y `date` en el *home* del usuario principal, y cada integrante aparece con su rostro diciendo su nombre y qué hizo en los primeros 10 segundos.
 
-* **Enlace al video (máx. 5 minutos, continuo y sin cortes):** [Ver video Sprint 3 en YouTube](https://youtu.be/TU_ENLACE_AQUI)
-* **Validación del código del sprint (`codigo_sprint3.txt`):**
-
-```bash
-echo "CODIGO_DEL_CAMPUS" > ~/codigo_sprint3.txt
-cat ~/codigo_sprint3.txt
-date
+[Ver video del Sprint 3 en YouTube](https://youtu.be/TU_ENLACE_DEL_SPRINT_3)

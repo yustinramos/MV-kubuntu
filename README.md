@@ -69,13 +69,13 @@ Este sitio documenta el diseño, instalación, administración y despliegue de u
 ## 5. Conclusiones por Integrante
 
 ### Yustin Ramos (`@yustinramos`)
-> *Conclusión pendiente por redactar en el cierre del Sprint 3 sobre el montaje de máquinas virtuales, gestión de repositorios con GitHub Pages y administración de redes.*
+> *A lo largo de este proceso aprendí a coordinar mejor el trabajo en equipo y a presentar los avances de manera clara y ordenada ante los demás. Durante la organización del material tuvimos inconvenientes al ubicar y subir algunos archivos en el lugar correcto, lo cual resolvimos revisando con detenimiento cada carpeta y verificando el orden antes de publicar. Si tuviera la oportunidad de repetirlo, establecería desde el inicio una organización más rigurosa de los documentos para trabajar con mayor fluidez.*
 
 ### Mariana Mejía (`@mejiamariana-desig`)
-> *Conclusión pendiente por redactar en el cierre del Sprint 3 sobre la configuración de Kubuntu (`g01-grafica`), el particionado manual en Debian 13 (`g01-consola`) y la seguridad con llaves SSH y firewall.*
+> *Durante el desarrollo de este proyecto aprendí a preparar los entornos de trabajo con mayor atención al detalle y a verificar que cada parte cumpliera con lo solicitado. En el camino se presentaron dificultades para lograr que las conexiones y las restricciones funcionaran como esperábamos sin afectar el acceso necesario, situación que logramos superar mediante pruebas constantes y ajustes ordenados. En una próxima experiencia, documentaría cada paso desde el comienzo para facilitar la revisión y evitar repeticiones.*
 
 ### Yeraldin Rivera (`@riverayeraldin44-source`)
-> *Conclusión pendiente por redactar en el cierre del Sprint 3 sobre la automatización con scripts en Bash, el manejo de procesos en Linux y el despliegue con Docker y Kubernetes.*
+> *Con la realización de estas etapas aprendí a estructurar mejor las tareas repetitivas y a comprender con mayor claridad el funcionamiento general del sistema durante su ejecución. En algunos momentos nos enfrentamos a fallos o resultados distintos a los previstos, los cuales solucionamos analizando el problema con paciencia y aplicando los cambios pertinentes hasta obtener el comportamiento adecuado. Si volviera a hacerlo, planificaría con mayor antelación las pruebas de cada etapa para trabajar con más tranquilidad en los cierres.*
 
 ---
 

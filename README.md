@@ -24,8 +24,8 @@ Este sitio documenta el diseño, instalación, administración y despliegue de u
 ## 2. Documentación por Sprints
 
 - [Sprint 1: Montaje, Particionado y Red](sprint-1.md) — Instalación de Kubuntu (`g01-grafica`) y Debian 13 (`g01-consola`), particionado manual, red, acceso SSH e instantáneas.
-- [Sprint 2: Servicios, Llaves SSH y Firewall](sprint-2.md) — Configuración de OpenSSH, autenticación sin contraseña con llaves criptográficas y reglas UFW.
-- [Sprint 3: Scripts, Procesos, Docker y Kubernetes](sprint-3.md) — Scripts `.sh` y `.desktop`, simulación de proceso zombi, imagen en Docker Hub y clúster en Minikube.
+- [Sprint 2: Servicios, Llaves SSH y Firewall](sprint-2.md) — Configuración de OpenSSH, simulación de proceso zombi, autenticación sin contraseña con llaves criptográficas y reglas UFW.
+- [Sprint 3: Scripts, Procesos, Docker y Kubernetes](sprint-3.md) — Scripts `.sh` y `.desktop`, imagen en Docker Hub y clúster en Minikube.
 
 ---
 

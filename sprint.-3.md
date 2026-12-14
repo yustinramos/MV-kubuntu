@@ -23,8 +23,19 @@ En este sprint se completó el cierre técnico y de documentación del proyecto 
 | **5. Código del sprint y sitio** | `echo "..." > ~/codigo_sprint3.txt`, `cat ~/codigo_sprint3.txt`, `date` | Guardar el código publicado por el docente en el home de las VMs y mostrarlo junto con la fecha en el video |
 
 ---
+## 3. Contenedor: ejecución, ciclo de vida e inspección
 
-## 3. Evidencias Gráficas (Sprint 3)
+| # | Comando | Descripción |
+|---|---------|-------------|
+| 1 | `docker run` | Crea e inicia un nuevo contenedor a partir de una imagen. Si la imagen no está descargada localmente, primero la obtiene desde el registro (como Docker Hub). Con opciones como `-it` permite ejecutar un contenedor interactivo con terminal. |
+| 2 | `docker ps` | Lista los contenedores que están corriendo actualmente. Con `-a` (`docker ps -a`) muestra también los que ya se detuvieron o terminaron, junto con su ID, nombre, imagen, estado y puertos. |
+| 3 | `docker exec` | Ejecuta un comando adicional dentro de un contenedor que ya está en ejecución (por ejemplo, abrir una terminal con `/bin/bash` o `/bin/sh`, o revisar un archivo o usuario dentro del contenedor). |
+| 4 | `docker logs` | Muestra la salida estándar (`stdout`) y los mensajes de error (`stderr`) que ha generado un contenedor, útil para revisar qué ha impreso o qué ocurrió durante su ejecución. |
+| 5 | `docker stop` | Detiene de forma ordenada uno o más contenedores activos: envía primero una señal de terminación (`SIGTERM`) para que cierren limpiamente y, si no responden tras un tiempo de espera, los fuerza con `SIGKILL`. |
+| 6 | `docker rm` | Elimina uno o más contenedores detenidos para liberar espacio o limpiar pruebas anteriores. Si el contenedor sigue corriendo, hay que detenerlo antes o usar `-f`. |
+| 7 | `docker inspect` | Muestra información detallada en formato JSON sobre la configuración y el estado de un contenedor (o imagen): red, dirección IP, puntos de montaje, usuario, variables de entorno y comandos. |
+
+## 4. Evidencias Gráficas (Sprint 3)
 
 > En cada captura de terminal se muestran el *prompt* (`usuario@equipo`), la fecha del sistema (`date`) y la salida completa sin recortes.
 
@@ -65,7 +76,7 @@ En este sprint se completó el cierre técnico y de documentación del proyecto 
 
 ---
 
-## 4. Video de Sustentación del Sprint 3 (Máximo 5 Minutos)
+## 5. Video de Sustentación del Sprint 3 (Máximo 5 Minutos)
 > En el video se muestra `codigo_sprint3.txt` con `cat` y `date` en el *home* del usuario principal, y cada integrante aparece con su rostro diciendo su nombre y qué hizo en los primeros 10 segundos.
 
 [Ver video del Sprint 3 en YouTube](https://youtu.be/TU_ENLACE_DEL_SPRINT_3)

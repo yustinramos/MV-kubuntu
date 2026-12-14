@@ -61,7 +61,7 @@ En este sprint se completó el cierre técnico y de documentación del proyecto 
 - **Comandos:** `kubectl scale deployment ... --replicas=4`, `kubectl get pods`, `kubectl delete pod ...`, `kubectl get pods` y `kubectl get rs`.
 ![Escalamiento a 4 réplicas y recreación de pod 3-05-1](img/s3-05-1k8s-escalar-borrar.png)
 ![Escalamiento a 4 réplicas y recreación de pod 3-05-2](img/s3-05-2k8s-escalar-borrar.png)
-![Escalamiento a 4 réplicas y recreación de pod 3-05-3](img/s3-05-3k8s-escalar-borrar.png)
+
 
 ---
 

@@ -1,10 +1,10 @@
-# Aclaración sobre la carga de capturas de evidencia (`MV-kubuntu`)
+# Sprint 2: Servicios (`MV-kubuntu`)
 
-## Motivo de la aclaración
-Durante la carga y organización de las evidencias en el repositorio **MV-kubuntu** (carpeta `aclaración Sprint-1`), se presentaron inconvenientes al subir o agrupar algunas imágenes. Este documento aclara y ordena las capturas correspondientes a cada apartado, manteniendo el registro de *prompt* (`usuario@equipo`) y fecha (`date`) en las evidencias donde aplica.
+Documentación y evidencias de la configuración de servicios, usuarios, firewall, acceso SSH sin contraseña, scripts, procesos y Docker Engine en el entorno de **Grupo 01** (`g01-consola` en Debian y `g01-grafica` en Kubuntu)[cite: 5, 7, 8, 9].
 
-## Acceso al repositorio y carga de imágenes
-- **Repositorio:** [⬅️Volver a la portada](README.md)
+[⬅️ Volver a la portada](README.md)
+
+---
 ---
 
 ## Relación de evidencias por apartado

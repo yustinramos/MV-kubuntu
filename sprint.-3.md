@@ -44,6 +44,8 @@ En este sprint se completó el cierre técnico y de documentación del proyecto 
 - **Comandos / Archivos:** `Dockerfile` en el repositorio, `docker build` y `docker images`.
 ![Dockerfile y construcción de imagen 3-01-1](img/s3-01-1dockerfile-build.png)
 ![Dockerfile y construcción de imagen 3-01-2](img/s3-01-2dockerfile-build.png)
+![Dockerfile y construcción de imagen 3-01-3](img/s3-01-2dockerfile-build.png)
+![Dockerfile y construcción de imagen 3-01-4](img/s3-01-2dockerfile-build.png)
 
 
 ### 3.2. Ciclo de vida del contenedor

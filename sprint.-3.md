@@ -60,7 +60,7 @@ En este sprint se completó el cierre técnico y de documentación del proyecto 
 - **Comandos / Evidencia:** `docker push`, `docker rmi`, `docker pull`, captura de la URL pública y `README` en Docker Hub.
 ![Push, pull y README en Docker Hub 3-03-1](img/s3-03-1docker-hub.png)
 ![Push, pull y README en Docker Hub 3-03-2](img/s3-03-2docker-hub.png)
-![URL del Docker hub](https://hub.docker.com/r/marianamejia22/g01-so)
+[URL del Docker hub](https://hub.docker.com/r/marianamejia22/g01-so)
 
 ### 3.4. Kubernetes en `g01-consola`: nodo, `Deployment` (2 réplicas) y verificación en el pod
 - **Qué se hizo:** Se arrancó Minikube con `--driver=docker` desde el usuario normal (sin `sudo`), se aplicó el YAML con 2 réplicas y `command: ["sleep", "infinity"]` (tras liberar `/var` y mover Docker a `/home/docker-data`), y se verificó dentro de un pod una herramienta instalada (`git --version`) y el usuario no-root (`whoami`).

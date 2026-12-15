@@ -68,6 +68,9 @@ En este sprint se completó el cierre técnico y de documentación del proyecto 
 ![Minikube, Deployment de 2 réplicas y verificación dentro del pod 3-04-1](img/s3-04-1k8s-deploy-exec.png)
 ![Minikube, Deployment de 2 réplicas y verificación dentro del pod 3-04-2](img/s3-04-2k8s-deploy-exec.png)
 ![Minikube, Deployment de 2 réplicas y verificación dentro del pod 3-04-3](img/s3-04-3k8s-deploy-exec.png)
+![Minikube, Deployment de 2 réplicas y verificación dentro del pod 3-04-4](img/s3-04-4k8s-deploy-exec.png)
+![Minikube, Deployment de 2 réplicas y verificación dentro del pod 3-04-5](img/s3-04-5k8s-deploy-exec.png)
+![Minikube, Deployment de 2 réplicas y verificación dentro del pod 3-04-6](img/s3-04-6k8s-deploy-exec.png)
 
 ### 3.5. Escalamiento a 4 réplicas y recreación automática de pod
 - **Qué se hizo:** Se escaló el `Deployment` a 4 réplicas, se borró un pod y se verificó con `get pods` (antes y después) cómo se recrea automáticamente, explicando quién lo recrea (el **ReplicaSet** gestionado por el **Deployment** para mantener las réplicas deseadas).

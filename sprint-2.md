@@ -4,10 +4,7 @@
 Durante la carga y organización de las evidencias en el repositorio **MV-kubuntu** (carpeta `aclaración Sprint-1`), se presentaron inconvenientes al subir o agrupar algunas imágenes. Este documento aclara y ordena las capturas correspondientes a cada apartado, manteniendo el registro de *prompt* (`usuario@equipo`) y fecha (`date`) en las evidencias donde aplica.
 
 ## Acceso al repositorio y carga de imágenes
-- **Repositorio:** [https://github.com/yustinramos/MV-kubuntu](README.md)
-- **Carpeta destino:** `aclaración Sprint-1/`
-- **Subir archivos directo a `aclaración Sprint-1`:** [https://github.com/yustinramos/MV-kubuntu/upload/main/aclaraci%C3%B3n%20Sprint-1](https://github.com/yustinramos/MV-kubuntu/upload/main/aclaraci%C3%B3n%20Sprint-1)
-
+- **Repositorio:** [⬅️Volver a la portada](README.md)
 ---
 
 ## Relación de evidencias por apartado
@@ -51,4 +48,4 @@ Durante la carga y organización de las evidencias en el repositorio **MV-kubunt
 - ![3.8 - Evidencia 2](img/ev-3-8-2.png)
 - ![3.8 - Evidencia 3](img/ev-3-8-3.png)
 
-[Ver video del Sprint 2 en YouTube](https://youtu.be/_t80IH9V8z8?si=Eh7epSrbYdRNVqpc)
+## [Ver video del Sprint 2 en YouTube](https://youtu.be/_t80IH9V8z8?si=Eh7epSrbYdRNVqpc)

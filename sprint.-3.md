@@ -84,4 +84,4 @@ En este sprint se completó el cierre técnico y de documentación del proyecto 
 ## 5. Video de Sustentación del Sprint 3 (Máximo 5 Minutos)
 > En el video se muestra `codigo_sprint3.txt` con `cat` y `date` en el *home* del usuario principal, y cada integrante aparece con su rostro diciendo su nombre y qué hizo en los primeros 10 segundos.
 
-[Ver video del Sprint 3 en YouTube](https://youtu.be/TU_ENLACE_DEL_SPRINT_3)
+[Ver video del Sprint 3 en YouTube](https://youtu.be/o5yXHItq9Xs)

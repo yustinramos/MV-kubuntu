@@ -33,8 +33,6 @@ Documentación y evidencias de la configuración de servicios, usuarios, firewal
 - ![3.5 - Evidencia 3](img/ev-3-5-3.png)
 - ![3.5 - Evidencia 4](img/ev-3-5-4.png)
 
-### 3.6. Script de consola — 1 imagen
-- ![3.6 - Evidencia 1](Sprint-1/ev-3-6-1.png)
 
 ### 3.7. Procesos (`R`, `S`, `T` y `Z` con `zombi.py`) — 5 imágenes
 - ![3.7 - Evidencia 1](img/ev-3-7-1.png)
